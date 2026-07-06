@@ -1,0 +1,11 @@
+langchain
+langchain_community
+langchain-core
+langchain-openai
+python-dotenv
+langchain-google-genai
+langchain-groq
+langchain-huggingface
+transformers
+torch
+torch-vision
