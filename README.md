@@ -207,8 +207,8 @@ Each topic focuses on understanding the underlying concept, experimenting with d
 # 📈 Learning Progress
 
 - [x] Models
-- [ ] Prompt Engineering
-- [ ] Output Parsers
+- [x] Prompt Engineering
+- [x] Output Parsers
 - [ ] Memory
 - [ ] Document Loaders
 - [ ] Text Splitters
@@ -216,7 +216,7 @@ Each topic focuses on understanding the underlying concept, experimenting with d
 - [ ] Vector Databases
 - [ ] Retrievers
 - [ ] RAG
-- [ ] Chains
+- [x] Chains
 - [ ] AI Agents
 - [ ] LangGraph
 - [ ] Projects
